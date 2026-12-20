@@ -23,15 +23,21 @@ Enterprise IT: Application Support, User Access Validation, Incident Documentati
 
 **1. Web Application Vulnerability Assessment**
    (Academic lab)
+
 WordPress security assessment using WPScan.
+
 Plugin and vulnerability enumeration.
+
 Documentation of security findings.
 
 **2. Security Monitoring and Incident Analysis**
+ 
   (Academic labs)
 
 Windows event and Sysmon log analysis using Splunk.
+
 Network traffic analysis using Wireshark.
+
 Security investigation and incident documentation.
 
 
