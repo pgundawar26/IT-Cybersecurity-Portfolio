@@ -22,6 +22,7 @@ Enterprise IT: Application Support, User Access Validation, Incident Documentati
 **Projects**
 
 **1. Web Application Vulnerability Assessment**
+   
    (Academic lab)
 
 WordPress security assessment using WPScan.
@@ -42,9 +43,11 @@ Security investigation and incident documentation.
 
 
 **Education**
+
 Master in Cybersecurity
 Utica University
 Expected Graduation: August 2027
 
 **Career Interests**
+
 IT Support | Systems Administration | Cybersecurity | Security Operations | Incident Response
