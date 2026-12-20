@@ -6,6 +6,7 @@ This portfolio showcases my academic cybersecurity labs, hands-on technical proj
 
 
 **Technical Skills**
+
 Operating Systems: Linux, Windows fundamentals
 
 Networking: TCP/IP, DNS, network troubleshooting, Wireshark
