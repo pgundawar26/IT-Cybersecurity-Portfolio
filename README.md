@@ -7,10 +7,15 @@ This portfolio showcases my academic cybersecurity labs, hands-on technical proj
 
 **Technical Skills**
 Operating Systems: Linux, Windows fundamentals
+
 Networking: TCP/IP, DNS, network troubleshooting, Wireshark
+
 Security Tools: Nmap, Nessus, WPScan, Splunk, Sysmon
+
 Security Areas: Vulnerability Assessment, Log Analysis, Incident Response, Malware Analysis
+
 Scripting: Python fundamentals
+
 Enterprise IT: Application Support, User Access Validation, Incident Documentation, Troubleshooting
 
 **Projects**
