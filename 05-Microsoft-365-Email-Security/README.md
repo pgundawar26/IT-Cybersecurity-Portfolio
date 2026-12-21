@@ -33,12 +33,17 @@ Legitimate uses include data loss prevention, encryption, disclaimers, and routi
 
 3. Reviewing and Exporting Inbox Rules
 The learning material introduced Exchange Online PowerShell commands:
+
+
 Install-Module -Name ExchangeOnlineManagement
+
 Connect-ExchangeOnline
+
 Get-InboxRule -Mailbox user@user.com | Export-Csv -NoTypeInformation InboxRules.csv
+
 Get-InboxRule retrieves existing rules for the specified mailbox. Export-Csv saves the returned information in CSV format. Appropriate permissions are required.
 
-4. Microsoft-Extractor-Suite
+5. Microsoft-Extractor-Suite
 The module introduced Microsoft-Extractor-Suite as a third-party PowerShell collection tool for gathering Microsoft 365 and Azure investigation data. The learning material described these commands:
 Connect-365
 Get-InboxRule
