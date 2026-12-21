@@ -19,7 +19,9 @@ Scripting: Python fundamentals
 
 Enterprise IT: Application Support, User Access Validation, Incident Documentation, Troubleshooting
 
+
 **Projects**
+
 
 **1. Web Application Vulnerability Assessment**
    
@@ -30,6 +32,7 @@ WordPress security assessment using WPScan.
 Plugin and vulnerability enumeration.
 
 Documentation of security findings.
+
 
 **2. Security Monitoring and Incident Analysis**
  
